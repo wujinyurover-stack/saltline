@@ -6,7 +6,7 @@ An original browser shooter. Maps, weapons, characters, clothes, effects, music 
 Used under free licences / 使用的自由授权内容
 - three.js, three-mesh-bvh, fflate: MIT License
 - ZCOOL QingKe HuangYou 站酷庆科黄油体 (title font, reduced to the characters in use): SIL Open Font License 1.1
-- Ma Shan Zheng, ZCOOL XiaoWei, Zhi Mang Xing, Noto CJK (shop signs, painted into pictures): SIL Open Font License 1.1
+- Ma Shan Zheng, ZCOOL XiaoWei, Zhi Mang Xing, Noto CJK, Federo, UnifrakturMaguntia, Playfair Display, Josefin Sans (shop signs, painted into pictures): SIL Open Font License 1.1
 - MakeHuman base body, shapes and skins (reshaped and repainted): CC0
 - Voice lines made with the Kokoro speech model: Apache License 2.0
 
