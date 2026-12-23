@@ -1,0 +1,16 @@
+盐线 SALTLINE
+
+An original browser shooter. Maps, weapons, characters, clothes, effects, music and sound were made for this game with the help of AI.
+原创网页射击游戏。地图、武器、人物、服装、特效、音乐和音效都为本游戏制作，制作过程使用了 AI。
+
+Used under free licences / 使用的自由授权内容
+- three.js, three-mesh-bvh, fflate: MIT License
+- ZCOOL QingKe HuangYou 站酷庆科黄油体 (title font, reduced to the characters in use): SIL Open Font License 1.1
+- MakeHuman base body, shapes and skins (reshaped and repainted): CC0
+- Voice lines made with the Kokoro speech model: Apache License 2.0
+
+MIT License (three.js, three-mesh-bvh, fflate)
+Copyright (c) 2010-2026 three.js authors
+Copyright (c) 2018 Garrett Johnson
+Copyright (c) 2026 Arjun Barrett
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
